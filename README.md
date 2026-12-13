@@ -16,7 +16,7 @@ Plataforma que conecta doadores de sangue a campanhas e horários de atendimento
 
 Sistema de informação hospitalar com interface em React, API REST em Spring Boot e banco H2.
 
-**Minha contribuição.** Documentei o diagrama de classes e atualizei a documentação da segunda sprint.
+**Minha contribuição.** Implementei endpoints da API REST em Java com Spring Boot, documentei o diagrama de classes e atualizei a documentação da segunda sprint.
 
 [Ver repositório](https://github.com/GuilhermeCostax/SistemaHospitalar) · [Ver demonstração](https://sistema-hospitalar-tau.vercel.app/) · [Ver meu commit de documentação](https://github.com/GuilhermeCostax/SistemaHospitalar/commit/c0d89ec863a694e23675d7bebd2406b5eb6c0f1e)
 
